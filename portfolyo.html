@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolyo | InterioLine</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="InterioLine portfolyosu: tamamlanmış ve devam eden tüm konut, villa ve ticari iç mimarlık projeleri. Her biri özenle tasarlandı.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+
+  <nav class="dock" id="dock" aria-label="Ana menü">
+    <div class="dock__side">
+      <a class="dock__link is-active" href="portfolyo.html" aria-label="Portfolyo">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5"/><rect x="13.5" y="3" width="7.5" height="7.5"/><rect x="3" y="13.5" width="7.5" height="7.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5"/></svg>
+        <span>Portfolyo</span>
+      </a>
+      <a class="dock__link" href="hakkimda.html" aria-label="Hakkımda">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.2-6 8-6s6.8 2 8 6"/></svg>
+        <span>Hakkımda</span>
+      </a>
+    </div>
+
+    <a class="dock__logo" id="dockLogo" href="index.html" aria-label="InterioLine ana sayfa">
+      <img class="dock__full" src="assets/logo/logo.png" alt="InterioLine">
+      <img class="dock__l" src="assets/logo/logo-l.png" alt="">
+    </a>
+
+    <div class="dock__side">
+      <a class="dock__link" href="hizmetler.html" aria-label="Hizmetler">
+        <svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
+        <span>Hizmetler</span>
+      </a>
+      <a class="dock__link" href="iletisim.html" aria-label="İletişim">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>İletişim</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <section class="page__head reveal">
+      <p class="eyebrow">Portfolyo</p>
+    </section>
+
+    <div class="filters reveal" id="filters">
+      <button class="is-active" data-filter="all">Tümü</button>
+      <button data-filter="konut">Konut</button>
+      <button data-filter="villa">Villa</button>
+      <button data-filter="ticari">Ticari</button>
+    </div>
+
+    <section class="grid" id="grid">
+
+      <article class="card reveal" data-cat="villa"
+        data-title="Örnek Daire-Island Green Construction" data-type="Villa" data-year="2026"
+        data-loc="İskele, Kıbrıs" data-area="Devam Ediyor"
+        data-desc="Kıbrıs'ta bünyesinde çalışmakta olduğum inşaat şirketinin örnek.">
+        <div class="card__img"><img src="assets/image/proje-01/kapak.webp" alt="Örnek Daire-Island Green Construction"></div>
+        <div class="card__meta"><h2>Örnek Daire-Island Green Construction</h2><span>Villa · 2026</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-01/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-01/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-01/render-2.webp" alt="Render 2">
+            <img src="assets/image/proje-01/render-3.webp" alt="Render 3">
+            <img src="assets/image/proje-01/render-4.webp" alt="Render 4">
+            <img src="assets/image/proje-01/render-5.webp" alt="Render 5">
+            <img src="assets/image/proje-01/render-6.webp" alt="Render 6">
+            <img src="assets/image/proje-01/render-7.webp" alt="Render 7">
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="villa"
+        data-title="Island Green Construction Mutfakları" data-type="Villa" data-year="2025"
+        data-loc="İskele, Kıbrıs" data-area="Devam Ediyor"
+        data-desc="Island Green Construction'a ait projenin mutfak alanları.">
+        <div class="card__img"><img src="assets/image/proje-02/kapak.webp" alt="Island Green Construction Mutfakları"></div>
+        <div class="card__meta"><h2>Island Green Construction Mutfakları</h2><span>Villa · 2025</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-02/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-02/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-02/render-2.webp" alt="Render 2">
+            <img src="assets/image/proje-02/render-3.webp" alt="Render 3">
+          </div>
+        </div>
+      </article>
+
+      <article class="card card--wide reveal" data-cat="konut"
+        data-title="Özkasırga Evi" data-type="Konut" data-year="2026"
+        data-loc="Gazimağusa, Kıbrıs" data-area="Tamamlandı"
+        data-desc="Gazimağusa da penthouse daire tasarımı.">
+        <div class="card__img"><img src="assets/image/proje-03/kapak.webp" alt="Özkasırga Evi"></div>
+        <div class="card__meta"><h2>Özkasırga Evi</h2><span>Konut · 2026</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-03/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-03/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-03/render-2.webp" alt="Render 2">
+            <img src="assets/image/proje-03/render-3.webp" alt="Render 3">
+            <img src="assets/image/proje-03/render-4.webp" alt="Render 4">
+            <img src="assets/image/proje-03/render-5.webp" alt="Render 5">
+            <img src="assets/image/proje-03/render-6.webp" alt="Render 6">
+            <img src="assets/image/proje-03/render-7.webp" alt="Render 7">
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="konut"
+        data-title="Stüdyo Daire" data-type="Konut" data-year="2026"
+        data-loc="İskele, Kıbrıs" data-area="Proje Aşamasında"
+        data-desc="Küçük ve inşaat aşamasında iyi planlanmayan bir stüdyo daire tasarımı.">
+        <div class="card__img"><img src="assets/image/proje-04/kapak.webp" alt="Stüdyo Daire"></div>
+        <div class="card__meta"><h2>Stüdyo Daire</h2><span>Konut · 2026</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-04/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-04/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-04/render-2.webp" alt="Render 2">
+            <img src="assets/image/proje-04/render-3.webp" alt="Render 3">
+            <img src="assets/image/proje-04/render-4.webp" alt="Render 4">
+            <img src="assets/image/proje-04/render-5.webp" alt="Render 5">
+            <img src="assets/image/proje-04/render-6.webp" alt="Render 6">
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="konut"
+        data-title="İnamlık Evi" data-type="Konut" data-year="2025"
+        data-loc="İskele, Kıbrıs" data-area="Tamamlandı"
+        data-desc="Çocuk odası ve tv ünitesi tasarımı.">
+        <div class="card__img"><img src="assets/image/proje-05/kapak.webp" alt="İnamlık Evi"></div>
+        <div class="card__meta"><h2>İnamlık Evi</h2><span>Konut · 2025</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-05/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-05/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-05/render-2.webp" alt="Render 2">
+            <img src="assets/image/proje-05/render-3.webp" alt="Render 3">
+            <img src="assets/image/proje-05/render-4.webp" alt="Render 4">
+          </div>
+        </div>
+      </article>
+
+      <article class="card card--wide reveal" data-cat="konut"
+        data-title="Taçoy Evi" data-type="Konut" data-year="2025"
+        data-loc="Lefkoşa, Kıbrıs" data-area="Tamamlandı"
+        data-desc="Lefkoşa'da yer alan modern bir konut tasarımı.">
+        <div class="card__img"><img src="assets/image/proje-06/kapak.webp" alt="Taçoy Evi"></div>
+        <div class="card__meta"><h2>Taçoy Evi</h2><span>Konut · 2025</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-06/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-06/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-06/render-2.webp" alt="Render 2">
+            <img src="assets/image/proje-06/render-3.webp" alt="Render 3">
+            <img src="assets/image/proje-06/render-4.webp" alt="Render 4">
+            <img src="assets/image/proje-06/render-5.webp" alt="Render 5">
+            <img src="assets/image/proje-06/render-6.webp" alt="Render 6">
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="villa"
+        data-title="Satvet Villa" data-type="Villa" data-year="2025"
+        data-loc="Gazimağusa, Kıbrıs" data-area="Tamamlandı"
+        data-desc="Tuzla bölgesinde yer alan Satvet Villası spor odası ve aydınlatma tasarımı.">
+        <div class="card__img"><img src="assets/image/proje-07/kapak.webp" alt="Satvet Villa"></div>
+        <div class="card__meta"><h2>Satvet Villa</h2><span>Villa · 2025</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-07/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-07/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-07/render-2.webp" alt="Render 2">
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="villa"
+        data-title="Çatı BBQ" data-type="Villa" data-year="2025"
+        data-loc="Yenierenköy, Kıbrıs" data-area="Tamamlandı"
+        data-desc="Island Green Construction Yalusa projesi çatı BBQ tasarımı.">
+        <div class="card__img"><img src="assets/image/proje-08/kapak.webp" alt="Çatı BBQ"></div>
+        <div class="card__meta"><h2>Çatı BBQ</h2><span>Villa · 2025</span></div>
+        <div class="card__data" hidden>
+          <div class="design">
+            <img src="assets/image/proje-08/kapak.webp" alt="Genel görünüm">
+            <img src="assets/image/proje-08/render-1.webp" alt="Render 1">
+            <img src="assets/image/proje-08/render-2.webp" alt="Render 2">
+            <img src="assets/image/proje-08/render-3.webp" alt="Render 3">
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- PROJE DETAY PENCERESİ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <button class="modal__close" id="modalClose" aria-label="Kapat">✕</button>
+    <div class="modal__body">
+      <div class="modal__gallery" id="mGallery"></div>
+      <aside class="modal__info">
+        <p class="eyebrow" id="mType"></p>
+        <h2 id="mTitle"></h2>
+        <p id="mDesc"></p>
+        <dl>
+          <div><dt>Konum</dt><dd id="mLoc"></dd></div>
+          <div><dt>Durum</dt><dd id="mArea"></dd></div>
+          <div><dt>Yıl</dt><dd id="mYear"></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span class="made"><span class="made__logo"><img src="assets/logo/studioline.png" alt="StudioLine"></span> Tarafından Oluşturulmuştur.</span>
+    <span>© 2026 InterioLine</span>
+    <span>interiolinesg@gmail.com</span>
+    <a href="https://www.instagram.com/interioline.sg" target="_blank" rel="noopener">Instagram</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
